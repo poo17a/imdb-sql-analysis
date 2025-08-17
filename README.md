@@ -9,6 +9,14 @@ All data analysis is performed using **SQL** on a **MySQL relational database**,
 
 ---
 
+## ❓ Problem Statement  
+The movie industry is highly unpredictable, with success often dependent on multiple factors like cast, genre, release timing, and budget.  
+
+**Business Challenge:**  
+👉 How can a new production house make informed decisions on producing a blockbuster movie using historical IMDb data?  
+
+---
+
 ## 🧩 Project Highlights
 
 - 📂 Ingested and structured **5+ million records** across **5 related tables**
@@ -87,7 +95,15 @@ A fully normalized schema design was implemented to ensure referential integrity
 
 ---
 
-## 🚀 Future Enhancements
+## 🏆 Results and Conclusion
+
+- Designed and implemented a scalable database for large-scale IMDb data.
+- Answered 70+ structured queries to simulate real-world production house decisions.
+- Identified critical success factors for planning a blockbuster movie.
+
+---
+
+## 🚀 Future Enhancements  
 
 - Add interactive dashboards using Power BI or Tableau
 - Integrate Python for deeper analysis and visualization
